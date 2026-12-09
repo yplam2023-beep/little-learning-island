@@ -1,0 +1,52 @@
+[
+  {
+    "id": "math-vertical-rocket",
+    "subject": "数学",
+    "title": "机器人的贴纸铺",
+    "description": "帮机器人算算贴纸有多少，再用竖式接一笔新订单。",
+    "art": "rocket",
+    "entry": "./cards/math-vertical-rocket/index.js",
+    "version": 28,
+    "transferGuide": "243×12＝2916，38×240＝9120。先看孩子独立列出的两行，再核对结果。"
+  },
+  {
+    "id": "english-clue-shop",
+    "subject": "英语",
+    "title": "魔法小店侦探",
+    "description": "从家门口走到小店，读故事、找线索，用英语回答。",
+    "art": "shop",
+    "entry": "./cards/english-clue-shop/index.js",
+    "version": 28,
+    "transferGuide": "听孩子自己说两句。I live in 后接地点，I can 后接会做的动作。"
+  },
+  {
+    "id": "chinese-sunflower-press",
+    "subject": "语文",
+    "title": "向日葵小报社",
+    "description": "轮流改四个单元的字词，自己决定标点落在哪里。",
+    "art": "press",
+    "entry": "./cards/chinese-sunflower-press/index.js",
+    "version": 28,
+    "transferGuide": "对照任务卡检查“姑娘、笑得”以及逗号、句号，再听孩子读一遍。"
+  },
+  {
+    "id": "chinese-reading-detective",
+    "subject": "语文",
+    "title": "阅读小侦探",
+    "description": "读雨景、观潮和神话故事，把题目问的事讲全。",
+    "art": "detective",
+    "entry": "./cards/chinese-reading-detective/index.js",
+    "version": 28,
+    "transferGuide": "换一段没玩过的短文，听孩子用自己的话答全两问。意思说对就可以，措辞可以不同。两张语文卡共用原有四次装扮奖励。"
+  },
+  {
+    "id": "math-word-detective",
+    "subject": "数学",
+    "title": "拆题画图小侦探",
+    "description": "分画笔、算运费、查票钱，读清问题再动手。",
+    "art": "word-math",
+    "entry": "./cards/math-word-detective/index.js",
+    "version": 28,
+    "transferGuide": "看本轮四步记录，再请孩子用纸笔算一道新题。查读题、摆图、列式、计算各步是否独立。两张数学卡共用四个奖位。"
+  }
+]
